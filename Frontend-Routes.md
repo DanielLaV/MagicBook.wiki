@@ -17,10 +17,8 @@ This page displays the specific post. It also displays the navigation bar with l
 * `PUT /posts/:postId`
 * `DELETE /posts/:postId`
 
-## `/posts/:postId/:commentId`
+## `/posts/:postId/:comments`
 ### Comment Details
 This page displays a specific post's comments. It also displays the navigation bar with links to navigate through the site.
-* `GET /posts/:postId/:commentId`
-* `PUT /posts/:postId/:commentId`
-* `DELETE /posts/:postId/:commentId`
+* `GET /posts/:postId/:comments`
 
