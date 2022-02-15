@@ -4,10 +4,6 @@
 
 This web app uses the following API routes to dynamically update the page.
 
-### Splash
-* This is the landing page where users who are not logged in will be able to sign up or log in.
-    * `GET /`
-
 ### Authentication
 * Users can login, signup or log in as a demo user.
     * `GET /signup`
