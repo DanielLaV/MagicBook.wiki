@@ -26,4 +26,4 @@ As a current, logged-in user:
 * U: I want to be able to change my comments
     * I will not be able to change other users' comments
 * D: I want to be able to delete my comments
-    * I will not be able to change other users' comments
+    * I will not be able to delete other users' comments
