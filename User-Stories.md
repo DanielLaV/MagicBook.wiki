@@ -4,9 +4,7 @@
 
 * C: As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
    * I want to be informed when I have incorrectly filled out the form
-* R: As a registered user, I want to be able to see my profile page when logged in
-* U: As a registered user, I want to be able to change my profile page
-   * I want to be informed when I have incorrectly filled out the form
+* R: As a registered user, I want to be able to see my feed when logged in
 
 ## Posts
 As a current, logged-in user:
