@@ -25,3 +25,8 @@ As a current, logged-in user:
     * I will not be able to change other users' comments
 * D: I want to be able to delete my comments
     * I will not be able to delete other users' comments
+
+## Chat
+As a current, logged-in user:
+* C: I want to be able to create chat messages in the chat room
+   * Chat messages can not be empty or the form will not be accepted
